@@ -6,6 +6,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0012-integer-to-roman) |
 | [0172-factorial-trailing-zeroes](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0172-factorial-trailing-zeroes) |
+| [0326-power-of-three](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0343-integer-break) |
 | [0836-rectangle-overlap](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0836-rectangle-overlap) |
@@ -128,6 +129,7 @@
 | [0143-reorder-list](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0342-power-of-four) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3483-unique-3-digit-even-numbers) |
 ## Database
