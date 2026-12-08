@@ -43,6 +43,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2256-minimum-average-difference) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -219,6 +220,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0209-minimum-size-subarray-sum) |
+| [2256-minimum-average-difference](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3903-smallest-stable-index-i) |
 ## Enumeration
 |  |
