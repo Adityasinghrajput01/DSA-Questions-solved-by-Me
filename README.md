@@ -76,6 +76,7 @@
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Linked List
 |  |
@@ -153,6 +154,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3718-smallest-missing-multiple-of-k) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
@@ -201,6 +203,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0055-jump-game) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Monotonic Stack
@@ -217,6 +220,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3340-check-balanced-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3340-check-balanced-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
@@ -335,4 +339,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0141-linked-list-cycle) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
