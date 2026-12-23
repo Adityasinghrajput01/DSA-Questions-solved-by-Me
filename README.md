@@ -339,6 +339,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0040-combination-sum-ii) |
+| [0077-combinations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0077-combinations) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
