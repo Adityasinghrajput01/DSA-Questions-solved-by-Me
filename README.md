@@ -34,6 +34,7 @@
 | [0039-combination-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0047-permutations-ii) |
 | [0055-jump-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0075-sort-colors) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
@@ -69,6 +70,7 @@
 | [0015-3sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0148-sort-list) |
@@ -343,6 +345,7 @@
 | [0039-combination-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 ## Floyd's Cycle Finding Algorithm
