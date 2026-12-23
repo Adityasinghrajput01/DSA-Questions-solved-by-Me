@@ -173,6 +173,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 | [0343-integer-break](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0343-integer-break) |
 | [0877-stone-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0877-stone-game) |
 ## Game Theory
@@ -223,6 +224,7 @@
 | [0006-zigzag-conversion](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3340-check-balanced-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3340-check-balanced-string) |
@@ -348,6 +350,7 @@
 | [0047-permutations-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
