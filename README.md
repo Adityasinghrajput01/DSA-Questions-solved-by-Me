@@ -37,6 +37,7 @@
 | [0047-permutations-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0047-permutations-ii) |
 | [0055-jump-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0209-minimum-size-subarray-sum) |
@@ -190,6 +191,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 | [0342-power-of-four](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0342-power-of-four) |
 ## Quicksort
@@ -349,6 +351,7 @@
 | [0046-permutations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 ## Floyd's Cycle Finding Algorithm
