@@ -27,5 +27,7 @@ class Solution {
        return true;
        else 
        return false;
+       //or
+       //return new StringBuilder(sb).reverse().toString.equals(sub);
     }
 }
