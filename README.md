@@ -35,6 +35,7 @@
 | [0040-combination-sum-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0040-combination-sum-ii) |
 | [0055-jump-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0075-sort-colors) |
+| [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0209-minimum-size-subarray-sum) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -185,6 +186,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 | [0342-power-of-four](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0342-power-of-four) |
 ## Quicksort
 |  |
@@ -340,6 +342,7 @@
 | [0039-combination-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0077-combinations) |
+| [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
