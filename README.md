@@ -20,6 +20,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3765-complete-prime-number](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3765-complete-prime-number) |
 | [3870-count-commas-in-range](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3875-construct-uniform-parity-array-i) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
@@ -172,6 +173,7 @@
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3765-complete-prime-number](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3765-complete-prime-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -249,6 +251,7 @@
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3483-unique-3-digit-even-numbers) |
+| [3765-complete-prime-number](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3765-complete-prime-number) |
 ## Geometry
 |  |
 | ------- |
