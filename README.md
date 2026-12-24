@@ -11,6 +11,7 @@
 | [0343-integer-break](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0343-integer-break) |
 | [0836-rectangle-overlap](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0877-stone-game) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3360-stone-removal-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -49,6 +50,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2256-minimum-average-difference) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2491-divide-players-into-teams-of-equal-skill) |
@@ -195,6 +197,7 @@
 | [0078-subsets](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 | [0342-power-of-four](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0342-power-of-four) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Quicksort
 |  |
 | ------- |
@@ -244,6 +247,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
@@ -356,6 +360,7 @@
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0216-combination-sum-iii) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -364,4 +369,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
