@@ -6,6 +6,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0012-integer-to-roman) |
 | [0172-factorial-trailing-zeroes](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0343-integer-break) |
@@ -378,4 +379,8 @@
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
