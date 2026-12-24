@@ -232,6 +232,7 @@
 | [0006-zigzag-conversion](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0093-restore-ip-addresses](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -361,6 +362,7 @@
 | [0077-combinations](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0216-combination-sum-iii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
