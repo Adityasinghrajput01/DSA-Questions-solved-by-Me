@@ -64,6 +64,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3903-smallest-stable-index-i) |
 | [3912-valid-elements-in-an-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3912-valid-elements-in-an-array) |
@@ -90,6 +91,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -168,6 +170,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3842-toggle-light-bulbs) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 ## Number Theory
@@ -215,6 +218,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
