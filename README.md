@@ -24,6 +24,7 @@
 | [3765-complete-prime-number](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3765-complete-prime-number) |
 | [3870-count-commas-in-range](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3894-traffic-signal-color) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Array
 |  |
@@ -219,6 +220,7 @@
 | [3360-stone-removal-game](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -246,6 +248,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
