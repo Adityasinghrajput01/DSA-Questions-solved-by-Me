@@ -54,6 +54,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2256-minimum-average-difference) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2491-divide-players-into-teams-of-equal-skill) |
@@ -165,6 +166,7 @@
 | [0904-fruit-into-baskets](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0904-fruit-into-baskets) |
 | [1331-rank-transform-of-an-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1331-rank-transform-of-an-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -242,6 +244,7 @@
 | [0093-restore-ip-addresses](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0131-palindrome-partitioning) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3340-check-balanced-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3340-check-balanced-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3498-reverse-degree-of-a-string) |
@@ -381,6 +384,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Combinatorics
 |  |
