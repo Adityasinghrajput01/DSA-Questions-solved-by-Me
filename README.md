@@ -198,6 +198,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
@@ -394,4 +395,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Adityasinghrajput01/DSA-Questions-solved-by-Me/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
